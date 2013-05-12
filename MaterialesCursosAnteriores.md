@@ -35,8 +35,8 @@
 ### 2010/2011
 
 * [Tema 1](https://docs.google.com/open?id=0B4Cklvu_Zw9fSE9ZSVZTY2lzVk0)
-* [Tema 2](https://docs.google.com/open?id=0B4Cklvu_Zw9fbHBYbU03WnlVbEk)
-* [Tema 4](https://docs.google.com/open?id=0B4Cklvu_Zw9fRlRtRVYzYnNrZTg)
+* [Tema 2](https://docs.google.com/open?id=0B4Cklvu_Zw9fRlRtRVYzYnNrZTg)
+* [Tema 4](https://docs.google.com/open?id=0B4Cklvu_Zw9fbHBYbU03WnlVbEk)
 
 ### 2011/2012
 
