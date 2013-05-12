@@ -41,6 +41,6 @@
 ### 2011/2012
 
 * [Tema 1](https://docs.google.com/open?id=0B4Cklvu_Zw9fdl80WDF1b1ZLeEk)
-* [Tema 2](https://docs.google.com/open?id=0B4Cklvu_Zw9feUQwdjJKMEhVOWc)
-* [Tema 3](https://docs.google.com/open?id=0B4Cklvu_Zw9fc2FXajBJdUh2ZDg)
-* [Tema 4](https://docs.google.com/open?id=0B4Cklvu_Zw9feTBBOTNHZFFNbms)
+* [Tema 2](https://docs.google.com/open?id=0B4Cklvu_Zw9feTBBOTNHZFFNbms)
+* [Tema 3](https://docs.google.com/open?id=0B4Cklvu_Zw9feUQwdjJKMEhVOWc)
+* [Tema 4](https://docs.google.com/open?id=0B4Cklvu_Zw9fc2FXajBJdUh2ZDg)
