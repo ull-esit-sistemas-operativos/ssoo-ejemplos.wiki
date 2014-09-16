@@ -1,4 +1,4 @@
-<a rel="license" href="http://creativecommons.org/licenses/by/3.0/deed.es"><img alt="Licencia Creative Commons" src="http://i.creativecommons.org/l/by/3.0/88x31.png"></a><br>Este material de <a href="http://github.com/aplatanado" rel="cc:attributionURL">Jesús Torres</a> está bajo una <a rel="license" href="http://creativecommons.org/licenses/by/3.0/deed.es">Licencia Creative Commons Atribución 3.0 Unported</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by/4.0/"><img alt="Licencia Creative Commons" style="border-width:0" src="https://i.creativecommons.org/l/by/4.0/88x31.png" /></a><br />Este material de <a xmlns:cc="http://creativecommons.org/ns#" href="http://jmtorres.webs.ull.es/" property="cc:attributionName" rel="cc:attributionURL">Jesús Torres</a> está bajo una <a rel="license" href="http://creativecommons.org/licenses/by/4.0/">Licencia Creative Commons Atribución 4.0 Internacional</a>.
 
 ## Teoría
 
@@ -44,3 +44,14 @@
 * [Tema 2](https://docs.google.com/open?id=0B4Cklvu_Zw9feTBBOTNHZFFNbms)
 * [Tema 3](https://docs.google.com/open?id=0B4Cklvu_Zw9feUQwdjJKMEhVOWc)
 * [Tema 4](https://docs.google.com/open?id=0B4Cklvu_Zw9fc2FXajBJdUh2ZDg)
+
+### 2012/2013
+
+* [Tema 1](https://drive.google.com/file/d/0B4Cklvu_Zw9faC1oTkU3cGlUMjQ/edit?usp=sharing)
+* [Tema 2](https://drive.google.com/file/d/0B4Cklvu_Zw9fQnpmbWdfVXYtczQ/edit?usp=sharing)
+* [Tema 3](https://drive.google.com/file/d/0B4Cklvu_Zw9fU1k3ejFnVG9XVXc/edit?usp=sharing) [[problemas](https://drive.google.com/file/d/0B4Cklvu_Zw9fV0tMandzdnpqbEE/edit?usp=sharing)]
+* [Tema 4](https://drive.google.com/file/d/0B4Cklvu_Zw9feWgyUk81VVV5cjQ/edit?usp=sharing)
+* [Tema 5](https://drive.google.com/file/d/0B4Cklvu_Zw9fYVdOMDY2S3FOWFU/edit?usp=sharing)
+* [Transparencias](https://drive.google.com/file/d/0B4Cklvu_Zw9fNzQwZDI5WXJhcTQ/edit?usp=sharing)
+* [Portada](https://drive.google.com/file/d/0B4Cklvu_Zw9fYktIZzZKa1hiOTg/edit?usp=sharing)
+* [Contraportada](https://drive.google.com/file/d/0B4Cklvu_Zw9fTXBWTy1uM2dwUTQ/edit?usp=sharing)
